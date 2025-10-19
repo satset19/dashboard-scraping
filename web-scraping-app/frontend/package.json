@@ -1,0 +1,35 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Web Scraping App Frontend",
+  "author": "Satriyo",
+  "private": true,
+  "scripts": {
+    "build": "umi build",
+    "dev": "umi dev",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,css,less,scss,json,md}\"",
+    "postinstall": "umi setup",
+    "setup": "umi setup",
+    "start": "umi dev"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "@umijs/max": "^4.5.2",
+    "@umijs/plugins": "^4.5.2",
+    "antd": "^5.11.1",
+    "axios": "^1.6.2",
+    "dayjs": "^1.11.10",
+    "lodash": "^4.17.21",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "umi": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "prettier": "^2.8.8",
+    "prettier-plugin-organize-imports": "^3.2.4",
+    "prettier-plugin-packagejson": "^2.4.3",
+    "typescript": "^5.2.2"
+  }
+}
