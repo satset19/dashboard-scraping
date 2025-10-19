@@ -4,8 +4,7 @@ import { MongooseModule } from '@nestjs/mongoose';
 @Module({
   imports: [
     MongooseModule.forRoot(
-      process.env.MONGODB_URI ||
-        'mongodb+srv://laksonosatriyo_db_user:VXm0Cy3ngGGNdnMd@cluster0.wvynexg.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0',
+      process.env.MONGODB_URI || 'mongodb://localhost:27017/web_scraper',
     ),
   ],
 })
